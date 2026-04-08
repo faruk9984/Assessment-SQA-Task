@@ -1,0 +1,1123 @@
+{
+  "info": {
+    "_postman_id": "fa31f89a-3860-4b09-862c-c6dcac84ebb0",
+    "name": "API Testing",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+    "_exporter_id": "39672701",
+    "_collection_link": "https://go.postman.co/collection/39672701-fa31f89a-3860-4b09-862c-c6dcac84ebb0?source=collection_link"
+  },
+  "item": [
+    {
+      "name": "Login",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "accept",
+            "value": "*/*"
+          },
+          {
+            "key": "accept-language",
+            "value": "en-US,en;q=0.9,bn;q=0.8"
+          },
+          {
+            "key": "content-type",
+            "value": "application/json"
+          },
+          {
+            "key": "dnt",
+            "value": "1"
+          },
+          {
+            "key": "origin",
+            "value": "https://microsoft.yosuite.net"
+          },
+          {
+            "key": "priority",
+            "value": "u=1, i"
+          },
+          {
+            "key": "referer",
+            "value": "https://microsoft.yosuite.net/"
+          },
+          {
+            "key": "sec-ch-ua",
+            "value": "\"Chromium\";v=\"146\", \"Not-A.Brand\";v=\"24\", \"Google Chrome\";v=\"146\""
+          },
+          {
+            "key": "sec-ch-ua-mobile",
+            "value": "?0"
+          },
+          {
+            "key": "sec-ch-ua-platform",
+            "value": "\"Windows\""
+          },
+          {
+            "key": "sec-fetch-dest",
+            "value": "empty"
+          },
+          {
+            "key": "sec-fetch-mode",
+            "value": "cors"
+          },
+          {
+            "key": "sec-fetch-site",
+            "value": "same-site"
+          },
+          {
+            "key": "user-agent",
+            "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/146.0.0.0 Safari/537.36"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\"email\":\"wawoyep961@besenica.com\",\"password\":\"HUG5dkQIJq@\"}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "https://api-user-account.yosuite.net/api/auth",
+          "protocol": "https",
+          "host": [
+            "api-user-account",
+            "yosuite",
+            "net"
+          ],
+          "path": [
+            "api",
+            "auth"
+          ]
+        },
+        "description": "Generated from cURL: curl 'https://api-user-account.yosuite.net/api/auth' \\\r\n  -H 'accept: */*' \\\r\n  -H 'accept-language: en-US,en;q=0.9,bn;q=0.8' \\\r\n  -H 'content-type: application/json' \\\r\n  -H 'dnt: 1' \\\r\n  -H 'origin: https://microsoft.yosuite.net' \\\r\n  -H 'priority: u=1, i' \\\r\n  -H 'referer: https://microsoft.yosuite.net/' \\\r\n  -H 'sec-ch-ua: \"Chromium\";v=\"146\", \"Not-A.Brand\";v=\"24\", \"Google Chrome\";v=\"146\"' \\\r\n  -H 'sec-ch-ua-mobile: ?0' \\\r\n  -H 'sec-ch-ua-platform: \"Windows\"' \\\r\n  -H 'sec-fetch-dest: empty' \\\r\n  -H 'sec-fetch-mode: cors' \\\r\n  -H 'sec-fetch-site: same-site' \\\r\n  -H 'user-agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/146.0.0.0 Safari/537.36' \\\r\n  --data-raw '{\"email\":\"wawoyep961@besenica.com\",\"password\":\"HUG5dkQIJq@\"}'"
+      },
+      "response": [
+        {
+          "name": "Login",
+          "originalRequest": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "accept",
+                "value": "*/*"
+              },
+              {
+                "key": "accept-language",
+                "value": "en-US,en;q=0.9,bn;q=0.8"
+              },
+              {
+                "key": "content-type",
+                "value": "application/json"
+              },
+              {
+                "key": "dnt",
+                "value": "1"
+              },
+              {
+                "key": "origin",
+                "value": "https://microsoft.yosuite.net"
+              },
+              {
+                "key": "priority",
+                "value": "u=1, i"
+              },
+              {
+                "key": "referer",
+                "value": "https://microsoft.yosuite.net/"
+              },
+              {
+                "key": "sec-ch-ua",
+                "value": "\"Chromium\";v=\"146\", \"Not-A.Brand\";v=\"24\", \"Google Chrome\";v=\"146\""
+              },
+              {
+                "key": "sec-ch-ua-mobile",
+                "value": "?0"
+              },
+              {
+                "key": "sec-ch-ua-platform",
+                "value": "\"Windows\""
+              },
+              {
+                "key": "sec-fetch-dest",
+                "value": "empty"
+              },
+              {
+                "key": "sec-fetch-mode",
+                "value": "cors"
+              },
+              {
+                "key": "sec-fetch-site",
+                "value": "same-site"
+              },
+              {
+                "key": "user-agent",
+                "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/146.0.0.0 Safari/537.36"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\r\n    \"email\": \"wawoyep961@besenica.com\",\r\n    \"password\": \"HUG5dkQIJq@\"\r\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "https://api-user-account.yosuite.net/api/auth",
+              "protocol": "https",
+              "host": [
+                "api-user-account",
+                "yosuite",
+                "net"
+              ],
+              "path": [
+                "api",
+                "auth"
+              ]
+            }
+          },
+          "status": "OK",
+          "code": 200,
+          "_postman_previewlanguage": null,
+          "header": [
+            {
+              "key": "Date",
+              "value": "Wed, 08 Apr 2026 15:37:45 GMT"
+            },
+            {
+              "key": "Content-Type",
+              "value": "application/json; charset=utf-8"
+            },
+            {
+              "key": "Transfer-Encoding",
+              "value": "chunked"
+            },
+            {
+              "key": "Connection",
+              "value": "keep-alive"
+            },
+            {
+              "key": "access-control-allow-origin",
+              "value": "*"
+            },
+            {
+              "key": "alt-svc",
+              "value": "h3=\":443\"; ma=86400"
+            },
+            {
+              "key": "content-security-policy",
+              "value": "default-src 'self';connect-src 'self' https://api.stripe.com https://undefined.s3.undefined.amazonaws.com;frame-src 'self' https://js.stripe.com https://hooks.stripe.com;child-src 'self' https://js.stripe.com;script-src 'self' https://js.stripe.com 'unsafe-inline';style-src 'self' https://fonts.googleapis.com https://js.stripe.com 'unsafe-inline';font-src 'self' https://fonts.gstatic.com;img-src 'self' https://*.stripe.com https://undefined.s3.undefined.amazonaws.com data: blob:;base-uri 'self';form-action 'self';frame-ancestors 'self';object-src 'none';script-src-attr 'none';upgrade-insecure-requests"
+            },
+            {
+              "key": "cross-origin-opener-policy",
+              "value": "same-origin"
+            },
+            {
+              "key": "cross-origin-resource-policy",
+              "value": "same-origin"
+            },
+            {
+              "key": "etag",
+              "value": "W/\"3ea-HKQTnw9Z91G5l6sSwHvG7YDU9ug\""
+            },
+            {
+              "key": "origin-agent-cluster",
+              "value": "?1"
+            },
+            {
+              "key": "referrer-policy",
+              "value": "no-referrer"
+            },
+            {
+              "key": "strict-transport-security",
+              "value": "max-age=15552000; includeSubDomains"
+            },
+            {
+              "key": "via",
+              "value": "1.1 Caddy"
+            },
+            {
+              "key": "via",
+              "value": "1.1 Caddy"
+            },
+            {
+              "key": "x-content-type-options",
+              "value": "nosniff"
+            },
+            {
+              "key": "x-dns-prefetch-control",
+              "value": "off"
+            },
+            {
+              "key": "x-download-options",
+              "value": "noopen"
+            },
+            {
+              "key": "x-frame-options",
+              "value": "SAMEORIGIN"
+            },
+            {
+              "key": "x-permitted-cross-domain-policies",
+              "value": "none"
+            },
+            {
+              "key": "x-ratelimit-limit",
+              "value": "5"
+            },
+            {
+              "key": "x-ratelimit-remaining",
+              "value": "3"
+            },
+            {
+              "key": "x-ratelimit-reset",
+              "value": "1775662707"
+            },
+            {
+              "key": "x-xss-protection",
+              "value": "0"
+            },
+            {
+              "key": "cf-cache-status",
+              "value": "DYNAMIC"
+            },
+            {
+              "key": "Nel",
+              "value": "{\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}"
+            },
+            {
+              "key": "Report-To",
+              "value": "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=jD2fjd0zCQWLScpwA57ivzveNBOFOUkiizjNHP7sndEIBuB2jHgP%2FWRZXVeHGhVj36NqKBQCkx6TKzgJZ7ohKG1B0cdVbqixVSmEBpxDQzpOYd8kDUsgrOgqqU3T5eyyfLeTUMJVVumXqYbcHihi\"}]}"
+            },
+            {
+              "key": "Content-Encoding",
+              "value": "br"
+            },
+            {
+              "key": "Server",
+              "value": "cloudflare"
+            },
+            {
+              "key": "CF-RAY",
+              "value": "9e925ad79e69f7a2-DAC"
+            }
+          ],
+          "cookie": [],
+          "body": "{\n    \"message\": \"Welcome, You're Logged In!\",\n    \"data\": {\n        \"token\": \"AES-eyJjaXBoZXJ0ZXh0IjoiVklTL2ZDeDdhVTZMQkJwNEtTZzBjcDl4cUhtdVZOb004MVdMR3BUWXRaUW5oeDRiU2c5bnVibjR4VjlKYUUwK0VEWU5LODNtbG1mYThPK3RnYjg2dzhNY2xnU0tKOWJ1QnhhZE9FLzk0TGg1SFBEeWl4ZVE0RzN5d3RsTlZSWDdWMDVFVlVOR2pFQmhyTGIwL0VUdGxreGY3dFJaYjYxZjR6NWtmVk5CbWwwSHNqZEJITXZvaGFmcGp5RDlkZ0l6QVhhaGpXc1VicFkrWnBEK1JXajU3RDI5M1hsd2ZpUVE0Y2dCOVdYR04rVzRhNGtJOGVGVnVqWWZneWptcHdVUS81cEVzayt4b2RyWEZEcmhHRG9DeDcrM3BlL0pTa1hKRTVVbGtMVjZ4TTVlUTlaMXVyQVdoZFBzU29DYml1NklrS091RkVkeXRldmVlNkJ3MHM5ai8zdXhyaUpGcmV6Umx0SnV1V1dFRE5qNXdUd0ZCWEdrZFRHTTI3N1c4WE5iU2ZnSlJGZ2Q2Y1lCcSthVnhFT09ENWErcE04bWlwSTJUbUV2TWlKVHE3Q2pEek0ySDN2cE9NNnNlWFlFcnl4QjNSZTU0R2tVbFFEcWxuYjV1bDhTRGlKWjZLK1RGVXZRTnA2Zlk4R0QyUjlacG10WlBtWFhUeDk5djNoL3hCdFUiLCJzYWx0IjoiMmQ3ZmE1MTgyMGE4YmNiNDhmY2IwYzc1OTM1NzM2MTciLCJpdiI6ImU5ZjFhMzFjZWZlMGFjOTgyNGU3NzU4ODliMDU3NjNhIiwiaXRlcmF0aW9ucyI6OTk5fQ==\",\n        \"current_workspace_id\": \"692fdff612638d98639c5d62\"\n    },\n    \"helperData\": {\n        \"verified\": true,\n        \"onboarded\": true\n    }\n}"
+        }
+      ]
+    },
+    {
+      "name": "Create Employee",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "accept",
+            "value": "*/*"
+          },
+          {
+            "key": "accept-language",
+            "value": "en-US,en;q=0.9,bn;q=0.8"
+          },
+          {
+            "key": "authorization",
+            "value": "Bearer AES-eyJjaXBoZXJ0ZXh0IjoiekU1azg0Sm9pSjhnbnB4OGgvcit6SWtjVmszNXVtNlp6Q012bTlKTUN6REFvZHFhVTlYNmZKczVURFZBUG04UThVV1RvdFFHTTBNbWg0VGxOL3B1cnd1M1ZxVXQyekdSRzhBa3pQRk1jOTRRYlE1aUcyaDhPTFh0Tlp0L1B3WXlLbThpME1ndnNPQ21jamVMc1dacjhMa0RlTmVPUlM2UFdUcjFGVDdUMXZBdDBNMU0xc1ZrYlEyZHNpSEhGN0NXRytnNFVXYW5Uc2Erb1RBL0FmRDhFRUdxWXI5OVNEUU40VFI1bkVwNVUxckE1VmZyUXpYTFZkL093Nm4wTVZrRzZ2UDhtOFNCaEZaYWJQTHJ3elhadklPN2VhQTN1US9QTFpDZUYzamZ1SnVsN1JwV21YOTJQZGlRMlc2NXZtTVZhYmxrOWZmNnBXZks5dVEwaUhwYlg2OHlDWjBONFpLN3hpaytvclU2MjdpOGFKUHdWVk9tT1U0SHNBTGVWR0gyVmR6dXZ1OEVLL212dlMvVHllc0MxcldZVFRLN1hmWjM0eER1ZEtKTTJLb1N0Z0N0SHVQcVNWTFZyTVUyb21rYjZMWjVwajBQL1lIZkY5OVRxRDl1QVNqMytSZ0xiT0JTcE1mRHdVTVowZ1NINUlWSDAwYTRtSmx2Q2orMUI2TXAiLCJzYWx0IjoiODcyZjE4OTQ2Mjc3NTA5MDU5MWQwN2QxY2I3MTE4MWIiLCJpdiI6IjEwMjM3OGZjM2E0OGIyOGQ5N2RhZjBhNjVlNzZlMDliIiwiaXRlcmF0aW9ucyI6OTk5fQ=="
+          },
+          {
+            "key": "dnt",
+            "value": "1"
+          },
+          {
+            "key": "origin",
+            "value": "https://microsoft.yosuite.net"
+          },
+          {
+            "key": "priority",
+            "value": "u=1, i"
+          },
+          {
+            "key": "referer",
+            "value": "https://microsoft.yosuite.net/"
+          },
+          {
+            "key": "sec-ch-ua",
+            "value": "\"Chromium\";v=\"146\", \"Not-A.Brand\";v=\"24\", \"Google Chrome\";v=\"146\""
+          },
+          {
+            "key": "sec-ch-ua-mobile",
+            "value": "?0"
+          },
+          {
+            "key": "sec-ch-ua-platform",
+            "value": "\"Windows\""
+          },
+          {
+            "key": "sec-fetch-dest",
+            "value": "empty"
+          },
+          {
+            "key": "sec-fetch-mode",
+            "value": "cors"
+          },
+          {
+            "key": "sec-fetch-site",
+            "value": "same-site"
+          },
+          {
+            "key": "user-agent",
+            "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/146.0.0.0 Safari/537.36"
+          }
+        ],
+        "body": {
+          "mode": "formdata",
+          "formdata": [
+            {
+              "key": "data",
+              "value": "{\"first_name\":\"asdaasdasf\",\"last_name\":\"df\",\"email\":\"1we@gmail.com\",\"address_group\":{\"present_address\":{\"street_1\":\"badda\",\"street_2\":null,\"country\":\"Bangladesh\",\"state\":\"Dhaka\",\"city\":\"Dhaka \",\"zip\":\"1212\"},\"permanent_address\":{\"same_as_present_address\":true,\"street_1\":\"badda\",\"street_2\":null,\"country\":\"Bangladesh\",\"state\":\"Dhaka\",\"city\":\"Dhaka \",\"zip\":\"1212\"}},\"phone\":\"\",\"employee_department_option_id\":\"69ad213852b0b8a3d20a9e8d\",\"employee_job_location_option_id\":\"692fe23e547f27aebd0f0c5e\",\"staff_id\":\"12324234\",\"middle_name\":null,\"social_security_no\":\"242\",\"employee_status_option_id\":\"692fdff8397c6c094bfb44a6\",\"employee_gender_option_id\":null,\"date_of_birth\":null,\"present_address\":null,\"permanent_address\":null,\"employee_job_type_option_id\":\"692fdff8397c6c094bfb44a9\",\"work_function\":null,\"employee_job_title_option_id\":\"695de8f46ad7f46c94066f23\",\"manager_id\":null,\"who_to_contact_id\":null,\"hire_date\":null,\"joining_date\":\"2026-04-08\",\"shift_option_id\":\"692fe275f348e6963301e216\",\"employer_tasks\":null,\"joiner_questions\":{\"695ddd1ce35026b82201d8b3\":null,\"697b3ceef1f074b159047766\":null}}",
+              "type": "text"
+            }
+          ]
+        },
+        "url": {
+          "raw": "https://api-backend.yosuite.net/component/modules/people/employee/e-onboarding-steps/form-component/store-content",
+          "protocol": "https",
+          "host": [
+            "api-backend",
+            "yosuite",
+            "net"
+          ],
+          "path": [
+            "component",
+            "modules",
+            "people",
+            "employee",
+            "e-onboarding-steps",
+            "form-component",
+            "store-content"
+          ]
+        },
+        "description": "Generated from cURL: curl 'https://api-backend.yosuite.net/component/modules/people/employee/e-onboarding-steps/form-component/store-content' \\\r\n  -H 'accept: */*' \\\r\n  -H 'accept-language: en-US,en;q=0.9,bn;q=0.8' \\\r\n  -H 'authorization: Bearer AES-eyJjaXBoZXJ0ZXh0IjoiekU1azg0Sm9pSjhnbnB4OGgvcit6SWtjVmszNXVtNlp6Q012bTlKTUN6REFvZHFhVTlYNmZKczVURFZBUG04UThVV1RvdFFHTTBNbWg0VGxOL3B1cnd1M1ZxVXQyekdSRzhBa3pQRk1jOTRRYlE1aUcyaDhPTFh0Tlp0L1B3WXlLbThpME1ndnNPQ21jamVMc1dacjhMa0RlTmVPUlM2UFdUcjFGVDdUMXZBdDBNMU0xc1ZrYlEyZHNpSEhGN0NXRytnNFVXYW5Uc2Erb1RBL0FmRDhFRUdxWXI5OVNEUU40VFI1bkVwNVUxckE1VmZyUXpYTFZkL093Nm4wTVZrRzZ2UDhtOFNCaEZaYWJQTHJ3elhadklPN2VhQTN1US9QTFpDZUYzamZ1SnVsN1JwV21YOTJQZGlRMlc2NXZtTVZhYmxrOWZmNnBXZks5dVEwaUhwYlg2OHlDWjBONFpLN3hpaytvclU2MjdpOGFKUHdWVk9tT1U0SHNBTGVWR0gyVmR6dXZ1OEVLL212dlMvVHllc0MxcldZVFRLN1hmWjM0eER1ZEtKTTJLb1N0Z0N0SHVQcVNWTFZyTVUyb21rYjZMWjVwajBQL1lIZkY5OVRxRDl1QVNqMytSZ0xiT0JTcE1mRHdVTVowZ1NINUlWSDAwYTRtSmx2Q2orMUI2TXAiLCJzYWx0IjoiODcyZjE4OTQ2Mjc3NTA5MDU5MWQwN2QxY2I3MTE4MWIiLCJpdiI6IjEwMjM3OGZjM2E0OGIyOGQ5N2RhZjBhNjVlNzZlMDliIiwiaXRlcmF0aW9ucyI6OTk5fQ==' \\\r\n  -H 'content-type: multipart/form-data; boundary=----WebKitFormBoundaryzTRzeMWmJMzTDk0u' \\\r\n  -H 'dnt: 1' \\\r\n  -H 'origin: https://microsoft.yosuite.net' \\\r\n  -H 'priority: u=1, i' \\\r\n  -H 'referer: https://microsoft.yosuite.net/' \\\r\n  -H 'sec-ch-ua: \"Chromium\";v=\"146\", \"Not-A.Brand\";v=\"24\", \"Google Chrome\";v=\"146\"' \\\r\n  -H 'sec-ch-ua-mobile: ?0' \\\r\n  -H 'sec-ch-ua-platform: \"Windows\"' \\\r\n  -H 'sec-fetch-dest: empty' \\\r\n  -H 'sec-fetch-mode: cors' \\\r\n  -H 'sec-fetch-site: same-site' \\\r\n  -H 'user-agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/146.0.0.0 Safari/537.36' \\\r\n  --data-raw $'------WebKitFormBoundaryzTRzeMWmJMzTDk0u\\r\\nContent-Disposition: form-data; name=\"data\"\\r\\n\\r\\n{\"first_name\":\"asdaasdasf\",\"last_name\":\"df\",\"email\":\"1we@gmail.com\",\"address_group\":{\"present_address\":{\"street_1\":\"badda\",\"street_2\":null,\"country\":\"Bangladesh\",\"state\":\"Dhaka\",\"city\":\"Dhaka \",\"zip\":\"1212\"},\"permanent_address\":{\"same_as_present_address\":true,\"street_1\":\"badda\",\"street_2\":null,\"country\":\"Bangladesh\",\"state\":\"Dhaka\",\"city\":\"Dhaka \",\"zip\":\"1212\"}},\"phone\":\"\",\"employee_department_option_id\":\"69ad213852b0b8a3d20a9e8d\",\"employee_job_location_option_id\":\"692fe23e547f27aebd0f0c5e\",\"staff_id\":\"12324234\",\"middle_name\":null,\"social_security_no\":\"242\",\"employee_status_option_id\":\"692fdff8397c6c094bfb44a6\",\"employee_gender_option_id\":null,\"date_of_birth\":null,\"present_address\":null,\"permanent_address\":null,\"employee_job_type_option_id\":\"692fdff8397c6c094bfb44a9\",\"work_function\":null,\"employee_job_title_option_id\":\"695de8f46ad7f46c94066f23\",\"manager_id\":null,\"who_to_contact_id\":null,\"hire_date\":null,\"joining_date\":\"2026-04-08\",\"shift_option_id\":\"692fe275f348e6963301e216\",\"employer_tasks\":null,\"joiner_questions\":{\"695ddd1ce35026b82201d8b3\":null,\"697b3ceef1f074b159047766\":null}}\\r\\n------WebKitFormBoundaryzTRzeMWmJMzTDk0u--\\r\\n'"
+      },
+      "response": [
+        {
+          "name": "Create Employee",
+          "originalRequest": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "accept",
+                "value": "*/*"
+              },
+              {
+                "key": "accept-language",
+                "value": "en-US,en;q=0.9,bn;q=0.8"
+              },
+              {
+                "key": "authorization",
+                "value": "Bearer AES-eyJjaXBoZXJ0ZXh0IjoiekU1azg0Sm9pSjhnbnB4OGgvcit6SWtjVmszNXVtNlp6Q012bTlKTUN6REFvZHFhVTlYNmZKczVURFZBUG04UThVV1RvdFFHTTBNbWg0VGxOL3B1cnd1M1ZxVXQyekdSRzhBa3pQRk1jOTRRYlE1aUcyaDhPTFh0Tlp0L1B3WXlLbThpME1ndnNPQ21jamVMc1dacjhMa0RlTmVPUlM2UFdUcjFGVDdUMXZBdDBNMU0xc1ZrYlEyZHNpSEhGN0NXRytnNFVXYW5Uc2Erb1RBL0FmRDhFRUdxWXI5OVNEUU40VFI1bkVwNVUxckE1VmZyUXpYTFZkL093Nm4wTVZrRzZ2UDhtOFNCaEZaYWJQTHJ3elhadklPN2VhQTN1US9QTFpDZUYzamZ1SnVsN1JwV21YOTJQZGlRMlc2NXZtTVZhYmxrOWZmNnBXZks5dVEwaUhwYlg2OHlDWjBONFpLN3hpaytvclU2MjdpOGFKUHdWVk9tT1U0SHNBTGVWR0gyVmR6dXZ1OEVLL212dlMvVHllc0MxcldZVFRLN1hmWjM0eER1ZEtKTTJLb1N0Z0N0SHVQcVNWTFZyTVUyb21rYjZMWjVwajBQL1lIZkY5OVRxRDl1QVNqMytSZ0xiT0JTcE1mRHdVTVowZ1NINUlWSDAwYTRtSmx2Q2orMUI2TXAiLCJzYWx0IjoiODcyZjE4OTQ2Mjc3NTA5MDU5MWQwN2QxY2I3MTE4MWIiLCJpdiI6IjEwMjM3OGZjM2E0OGIyOGQ5N2RhZjBhNjVlNzZlMDliIiwiaXRlcmF0aW9ucyI6OTk5fQ=="
+              },
+              {
+                "key": "dnt",
+                "value": "1"
+              },
+              {
+                "key": "origin",
+                "value": "https://microsoft.yosuite.net"
+              },
+              {
+                "key": "priority",
+                "value": "u=1, i"
+              },
+              {
+                "key": "referer",
+                "value": "https://microsoft.yosuite.net/"
+              },
+              {
+                "key": "sec-ch-ua",
+                "value": "\"Chromium\";v=\"146\", \"Not-A.Brand\";v=\"24\", \"Google Chrome\";v=\"146\""
+              },
+              {
+                "key": "sec-ch-ua-mobile",
+                "value": "?0"
+              },
+              {
+                "key": "sec-ch-ua-platform",
+                "value": "\"Windows\""
+              },
+              {
+                "key": "sec-fetch-dest",
+                "value": "empty"
+              },
+              {
+                "key": "sec-fetch-mode",
+                "value": "cors"
+              },
+              {
+                "key": "sec-fetch-site",
+                "value": "same-site"
+              },
+              {
+                "key": "user-agent",
+                "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/146.0.0.0 Safari/537.36"
+              }
+            ],
+            "body": {
+              "mode": "formdata",
+              "formdata": [
+                {
+                  "key": "data",
+                  "value": "{\"first_name\":\"asdaasdasf\",\"last_name\":\"df\",\"email\":\"we1@gmail.com\",\"address_group\":{\"present_address\":{\"street_1\":\"badda\",\"street_2\":null,\"country\":\"Bangladesh\",\"state\":\"Dhaka\",\"city\":\"Dhaka \",\"zip\":\"1212\"},\"permanent_address\":{\"same_as_present_address\":true,\"street_1\":\"badda\",\"street_2\":null,\"country\":\"Bangladesh\",\"state\":\"Dhaka\",\"city\":\"Dhaka \",\"zip\":\"1212\"}},\"phone\":\"\",\"employee_department_option_id\":\"69ad213852b0b8a3d20a9e8d\",\"employee_job_location_option_id\":\"692fe23e547f27aebd0f0c5e\",\"staff_id\":\"QA100\",\"middle_name\":null,\"social_security_no\":\"242\",\"employee_status_option_id\":\"692fdff8397c6c094bfb44a6\",\"employee_gender_option_id\":null,\"date_of_birth\":null,\"present_address\":null,\"permanent_address\":null,\"employee_job_type_option_id\":\"692fdff8397c6c094bfb44a9\",\"work_function\":null,\"employee_job_title_option_id\":\"695de8f46ad7f46c94066f23\",\"manager_id\":null,\"who_to_contact_id\":null,\"hire_date\":null,\"joining_date\":\"2026-04-08\",\"shift_option_id\":\"692fe275f348e6963301e216\",\"employer_tasks\":null,\"joiner_questions\":{\"695ddd1ce35026b82201d8b3\":null,\"697b3ceef1f074b159047766\":null}}",
+                  "type": "text"
+                }
+              ]
+            },
+            "url": {
+              "raw": "https://api-backend.yosuite.net/component/modules/people/employee/e-onboarding-steps/form-component/store-content",
+              "protocol": "https",
+              "host": [
+                "api-backend",
+                "yosuite",
+                "net"
+              ],
+              "path": [
+                "component",
+                "modules",
+                "people",
+                "employee",
+                "e-onboarding-steps",
+                "form-component",
+                "store-content"
+              ]
+            }
+          },
+          "status": "OK",
+          "code": 200,
+          "_postman_previewlanguage": null,
+          "header": [
+            {
+              "key": "Date",
+              "value": "Wed, 08 Apr 2026 15:51:11 GMT"
+            },
+            {
+              "key": "Content-Type",
+              "value": "application/json"
+            },
+            {
+              "key": "Content-Length",
+              "value": "162"
+            },
+            {
+              "key": "Connection",
+              "value": "keep-alive"
+            },
+            {
+              "key": "access-control-allow-credentials",
+              "value": "true"
+            },
+            {
+              "key": "access-control-allow-origin",
+              "value": "https://microsoft.yosuite.net"
+            },
+            {
+              "key": "access-control-expose-headers",
+              "value": "*"
+            },
+            {
+              "key": "alt-svc",
+              "value": "h3=\":443\"; ma=86400"
+            },
+            {
+              "key": "Cache-Control",
+              "value": "no-cache, private"
+            },
+            {
+              "key": "Content-Encoding",
+              "value": "gzip"
+            },
+            {
+              "key": "vary",
+              "value": "Origin"
+            },
+            {
+              "key": "vary",
+              "value": "accept-encoding"
+            },
+            {
+              "key": "via",
+              "value": "1.1 Caddy"
+            },
+            {
+              "key": "via",
+              "value": "1.1 Caddy"
+            },
+            {
+              "key": "cf-cache-status",
+              "value": "DYNAMIC"
+            },
+            {
+              "key": "Nel",
+              "value": "{\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}"
+            },
+            {
+              "key": "Report-To",
+              "value": "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=nOjGggil6OGk5MvQzhXOpdd15PBPqgmVOC2IvoP1SMf7hR6JQvDy9OPHRbtCvOyUbgs7Q75DFMSqxMKQYqoCWE5cIFrnDNMiJp%2B4pzlhE3cAiNDTFdlYSxCCJTgJC0RPIVwVXlcbRZ5q1w%3D%3D\"}]}"
+            },
+            {
+              "key": "Server",
+              "value": "cloudflare"
+            },
+            {
+              "key": "CF-RAY",
+              "value": "9e926db5fd2e8dfd-DAC"
+            }
+          ],
+          "cookie": [],
+          "body": "{\n    \"message\": {\n        \"success\": [\n            \"Employee Added Successfully!\",\n            \"You’ve successfully added a new employee, you can find the employee onboarding updates on their profile.\"\n        ]\n    },\n    \"tracer\": null,\n    \"data\": {}\n}"
+        }
+      ]
+    },
+    {
+      "name": "Award Creation",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "accept",
+            "value": "*/*"
+          },
+          {
+            "key": "accept-language",
+            "value": "en-US,en;q=0.9,bn;q=0.8"
+          },
+          {
+            "key": "authorization",
+            "value": "Bearer AES-eyJjaXBoZXJ0ZXh0IjoiekU1azg0Sm9pSjhnbnB4OGgvcit6SWtjVmszNXVtNlp6Q012bTlKTUN6REFvZHFhVTlYNmZKczVURFZBUG04UThVV1RvdFFHTTBNbWg0VGxOL3B1cnd1M1ZxVXQyekdSRzhBa3pQRk1jOTRRYlE1aUcyaDhPTFh0Tlp0L1B3WXlLbThpME1ndnNPQ21jamVMc1dacjhMa0RlTmVPUlM2UFdUcjFGVDdUMXZBdDBNMU0xc1ZrYlEyZHNpSEhGN0NXRytnNFVXYW5Uc2Erb1RBL0FmRDhFRUdxWXI5OVNEUU40VFI1bkVwNVUxckE1VmZyUXpYTFZkL093Nm4wTVZrRzZ2UDhtOFNCaEZaYWJQTHJ3elhadklPN2VhQTN1US9QTFpDZUYzamZ1SnVsN1JwV21YOTJQZGlRMlc2NXZtTVZhYmxrOWZmNnBXZks5dVEwaUhwYlg2OHlDWjBONFpLN3hpaytvclU2MjdpOGFKUHdWVk9tT1U0SHNBTGVWR0gyVmR6dXZ1OEVLL212dlMvVHllc0MxcldZVFRLN1hmWjM0eER1ZEtKTTJLb1N0Z0N0SHVQcVNWTFZyTVUyb21rYjZMWjVwajBQL1lIZkY5OVRxRDl1QVNqMytSZ0xiT0JTcE1mRHdVTVowZ1NINUlWSDAwYTRtSmx2Q2orMUI2TXAiLCJzYWx0IjoiODcyZjE4OTQ2Mjc3NTA5MDU5MWQwN2QxY2I3MTE4MWIiLCJpdiI6IjEwMjM3OGZjM2E0OGIyOGQ5N2RhZjBhNjVlNzZlMDliIiwiaXRlcmF0aW9ucyI6OTk5fQ=="
+          },
+          {
+            "key": "dnt",
+            "value": "1"
+          },
+          {
+            "key": "origin",
+            "value": "https://microsoft.yosuite.net"
+          },
+          {
+            "key": "priority",
+            "value": "u=1, i"
+          },
+          {
+            "key": "referer",
+            "value": "https://microsoft.yosuite.net/"
+          },
+          {
+            "key": "sec-ch-ua",
+            "value": "\"Chromium\";v=\"146\", \"Not-A.Brand\";v=\"24\", \"Google Chrome\";v=\"146\""
+          },
+          {
+            "key": "sec-ch-ua-mobile",
+            "value": "?0"
+          },
+          {
+            "key": "sec-ch-ua-platform",
+            "value": "\"Windows\""
+          },
+          {
+            "key": "sec-fetch-dest",
+            "value": "empty"
+          },
+          {
+            "key": "sec-fetch-mode",
+            "value": "cors"
+          },
+          {
+            "key": "sec-fetch-site",
+            "value": "same-site"
+          },
+          {
+            "key": "user-agent",
+            "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/146.0.0.0 Safari/537.36"
+          }
+        ],
+        "body": {
+          "mode": "formdata",
+          "formdata": [
+            {
+              "key": "data",
+              "value": "{\"employee_id\":\"69ad215e52b0b8a3d20a9eae\",\"disburse_date\":\"2026-04-10\",\"award_id\":\"69cdf844df998483bb0e1bd3\",\"note\":\"Best in Best\",\"doc_template_id\":null}",
+              "type": "text"
+            }
+          ]
+        },
+        "url": {
+          "raw": "https://api-backend.yosuite.net/component/modules/appreciations/appreciation/form/form-component/store-content",
+          "protocol": "https",
+          "host": [
+            "api-backend",
+            "yosuite",
+            "net"
+          ],
+          "path": [
+            "component",
+            "modules",
+            "appreciations",
+            "appreciation",
+            "form",
+            "form-component",
+            "store-content"
+          ]
+        },
+        "description": "Generated from cURL: curl 'https://api-backend.yosuite.net/component/modules/appreciations/appreciation/form/form-component/store-content' \\\r\n  -H 'accept: */*' \\\r\n  -H 'accept-language: en-US,en;q=0.9,bn;q=0.8' \\\r\n  -H 'authorization: Bearer AES-eyJjaXBoZXJ0ZXh0IjoiekU1azg0Sm9pSjhnbnB4OGgvcit6SWtjVmszNXVtNlp6Q012bTlKTUN6REFvZHFhVTlYNmZKczVURFZBUG04UThVV1RvdFFHTTBNbWg0VGxOL3B1cnd1M1ZxVXQyekdSRzhBa3pQRk1jOTRRYlE1aUcyaDhPTFh0Tlp0L1B3WXlLbThpME1ndnNPQ21jamVMc1dacjhMa0RlTmVPUlM2UFdUcjFGVDdUMXZBdDBNMU0xc1ZrYlEyZHNpSEhGN0NXRytnNFVXYW5Uc2Erb1RBL0FmRDhFRUdxWXI5OVNEUU40VFI1bkVwNVUxckE1VmZyUXpYTFZkL093Nm4wTVZrRzZ2UDhtOFNCaEZaYWJQTHJ3elhadklPN2VhQTN1US9QTFpDZUYzamZ1SnVsN1JwV21YOTJQZGlRMlc2NXZtTVZhYmxrOWZmNnBXZks5dVEwaUhwYlg2OHlDWjBONFpLN3hpaytvclU2MjdpOGFKUHdWVk9tT1U0SHNBTGVWR0gyVmR6dXZ1OEVLL212dlMvVHllc0MxcldZVFRLN1hmWjM0eER1ZEtKTTJLb1N0Z0N0SHVQcVNWTFZyTVUyb21rYjZMWjVwajBQL1lIZkY5OVRxRDl1QVNqMytSZ0xiT0JTcE1mRHdVTVowZ1NINUlWSDAwYTRtSmx2Q2orMUI2TXAiLCJzYWx0IjoiODcyZjE4OTQ2Mjc3NTA5MDU5MWQwN2QxY2I3MTE4MWIiLCJpdiI6IjEwMjM3OGZjM2E0OGIyOGQ5N2RhZjBhNjVlNzZlMDliIiwiaXRlcmF0aW9ucyI6OTk5fQ==' \\\r\n  -H 'content-type: multipart/form-data; boundary=----WebKitFormBoundaryjq6jAOK7o8uz2r0q' \\\r\n  -H 'dnt: 1' \\\r\n  -H 'origin: https://microsoft.yosuite.net' \\\r\n  -H 'priority: u=1, i' \\\r\n  -H 'referer: https://microsoft.yosuite.net/' \\\r\n  -H 'sec-ch-ua: \"Chromium\";v=\"146\", \"Not-A.Brand\";v=\"24\", \"Google Chrome\";v=\"146\"' \\\r\n  -H 'sec-ch-ua-mobile: ?0' \\\r\n  -H 'sec-ch-ua-platform: \"Windows\"' \\\r\n  -H 'sec-fetch-dest: empty' \\\r\n  -H 'sec-fetch-mode: cors' \\\r\n  -H 'sec-fetch-site: same-site' \\\r\n  -H 'user-agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/146.0.0.0 Safari/537.36' \\\r\n  --data-raw $'------WebKitFormBoundaryjq6jAOK7o8uz2r0q\\r\\nContent-Disposition: form-data; name=\"data\"\\r\\n\\r\\n{\"employee_id\":\"69ad215e52b0b8a3d20a9eae\",\"disburse_date\":\"2026-04-10\",\"award_id\":\"69cdf844df998483bb0e1bd3\",\"note\":\"Best in Best\",\"doc_template_id\":null}\\r\\n------WebKitFormBoundaryjq6jAOK7o8uz2r0q--\\r\\n'"
+      },
+      "response": [
+        {
+          "name": "Award Creation",
+          "originalRequest": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "accept",
+                "value": "*/*"
+              },
+              {
+                "key": "accept-language",
+                "value": "en-US,en;q=0.9,bn;q=0.8"
+              },
+              {
+                "key": "authorization",
+                "value": "Bearer AES-eyJjaXBoZXJ0ZXh0IjoiekU1azg0Sm9pSjhnbnB4OGgvcit6SWtjVmszNXVtNlp6Q012bTlKTUN6REFvZHFhVTlYNmZKczVURFZBUG04UThVV1RvdFFHTTBNbWg0VGxOL3B1cnd1M1ZxVXQyekdSRzhBa3pQRk1jOTRRYlE1aUcyaDhPTFh0Tlp0L1B3WXlLbThpME1ndnNPQ21jamVMc1dacjhMa0RlTmVPUlM2UFdUcjFGVDdUMXZBdDBNMU0xc1ZrYlEyZHNpSEhGN0NXRytnNFVXYW5Uc2Erb1RBL0FmRDhFRUdxWXI5OVNEUU40VFI1bkVwNVUxckE1VmZyUXpYTFZkL093Nm4wTVZrRzZ2UDhtOFNCaEZaYWJQTHJ3elhadklPN2VhQTN1US9QTFpDZUYzamZ1SnVsN1JwV21YOTJQZGlRMlc2NXZtTVZhYmxrOWZmNnBXZks5dVEwaUhwYlg2OHlDWjBONFpLN3hpaytvclU2MjdpOGFKUHdWVk9tT1U0SHNBTGVWR0gyVmR6dXZ1OEVLL212dlMvVHllc0MxcldZVFRLN1hmWjM0eER1ZEtKTTJLb1N0Z0N0SHVQcVNWTFZyTVUyb21rYjZMWjVwajBQL1lIZkY5OVRxRDl1QVNqMytSZ0xiT0JTcE1mRHdVTVowZ1NINUlWSDAwYTRtSmx2Q2orMUI2TXAiLCJzYWx0IjoiODcyZjE4OTQ2Mjc3NTA5MDU5MWQwN2QxY2I3MTE4MWIiLCJpdiI6IjEwMjM3OGZjM2E0OGIyOGQ5N2RhZjBhNjVlNzZlMDliIiwiaXRlcmF0aW9ucyI6OTk5fQ=="
+              },
+              {
+                "key": "dnt",
+                "value": "1"
+              },
+              {
+                "key": "origin",
+                "value": "https://microsoft.yosuite.net"
+              },
+              {
+                "key": "priority",
+                "value": "u=1, i"
+              },
+              {
+                "key": "referer",
+                "value": "https://microsoft.yosuite.net/"
+              },
+              {
+                "key": "sec-ch-ua",
+                "value": "\"Chromium\";v=\"146\", \"Not-A.Brand\";v=\"24\", \"Google Chrome\";v=\"146\""
+              },
+              {
+                "key": "sec-ch-ua-mobile",
+                "value": "?0"
+              },
+              {
+                "key": "sec-ch-ua-platform",
+                "value": "\"Windows\""
+              },
+              {
+                "key": "sec-fetch-dest",
+                "value": "empty"
+              },
+              {
+                "key": "sec-fetch-mode",
+                "value": "cors"
+              },
+              {
+                "key": "sec-fetch-site",
+                "value": "same-site"
+              },
+              {
+                "key": "user-agent",
+                "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/146.0.0.0 Safari/537.36"
+              }
+            ],
+            "body": {
+              "mode": "formdata",
+              "formdata": [
+                {
+                  "key": "data",
+                  "value": "{\"employee_id\":\"69ad215e52b0b8a3d20a9eae\",\"disburse_date\":\"2026-04-10\",\"award_id\":\"69cdf844df998483bb0e1bd3\",\"note\":\"Best in Best\",\"doc_template_id\":null}",
+                  "type": "text"
+                }
+              ]
+            },
+            "url": {
+              "raw": "https://api-backend.yosuite.net/component/modules/appreciations/appreciation/form/form-component/store-content",
+              "protocol": "https",
+              "host": [
+                "api-backend",
+                "yosuite",
+                "net"
+              ],
+              "path": [
+                "component",
+                "modules",
+                "appreciations",
+                "appreciation",
+                "form",
+                "form-component",
+                "store-content"
+              ]
+            }
+          },
+          "status": "OK",
+          "code": 200,
+          "_postman_previewlanguage": null,
+          "header": [
+            {
+              "key": "Date",
+              "value": "Wed, 08 Apr 2026 15:53:46 GMT"
+            },
+            {
+              "key": "Content-Type",
+              "value": "application/json"
+            },
+            {
+              "key": "Content-Length",
+              "value": "289"
+            },
+            {
+              "key": "Connection",
+              "value": "keep-alive"
+            },
+            {
+              "key": "access-control-allow-credentials",
+              "value": "true"
+            },
+            {
+              "key": "access-control-allow-origin",
+              "value": "https://microsoft.yosuite.net"
+            },
+            {
+              "key": "access-control-expose-headers",
+              "value": "*"
+            },
+            {
+              "key": "alt-svc",
+              "value": "h3=\":443\"; ma=86400"
+            },
+            {
+              "key": "Cache-Control",
+              "value": "no-cache, private"
+            },
+            {
+              "key": "Content-Encoding",
+              "value": "gzip"
+            },
+            {
+              "key": "vary",
+              "value": "Origin"
+            },
+            {
+              "key": "vary",
+              "value": "accept-encoding"
+            },
+            {
+              "key": "via",
+              "value": "1.1 Caddy"
+            },
+            {
+              "key": "via",
+              "value": "1.1 Caddy"
+            },
+            {
+              "key": "cf-cache-status",
+              "value": "DYNAMIC"
+            },
+            {
+              "key": "Nel",
+              "value": "{\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}"
+            },
+            {
+              "key": "Report-To",
+              "value": "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=XK4sU2YgxziGWINM5WT8hot1ERxA7t3UpDQ6U3o9doKMdEf0s7GXcHwbchc6r4c3hxqQDr9uL4ZkTwyPhjWxIC1UkS%2FErTnluc2uskGsMbjX5OzMve%2FXf%2BW0ugqIm6DJUxQlJrLvMmq6Ow%3D%3D\"}]}"
+            },
+            {
+              "key": "Server",
+              "value": "cloudflare"
+            },
+            {
+              "key": "CF-RAY",
+              "value": "9e92723c59e15853-DAC"
+            }
+          ],
+          "cookie": [],
+          "body": "{\n    \"message\": {\n        \"success\": [\n            \"Data Inserted Successfully\"\n        ]\n    },\n    \"tracer\": null,\n    \"data\": {\n        \"employee_id\": \"69ad215e52b0b8a3d20a9eae\",\n        \"disburse_date\": \"2026-04-10T00:00:00.000000Z\",\n        \"award_id\": \"69cdf844df998483bb0e1bd3\",\n        \"note\": \"Best in Best\",\n        \"doc_template_id\": null,\n        \"workspace_id\": \"692fdff612638d98639c5d62\",\n        \"created_by\": \"692fdfff547f27aebd0f0c4c\",\n        \"updated_at\": \"2026-04-08T00:00:00.000000Z\",\n        \"created_at\": \"2026-04-08T00:00:00.000000Z\",\n        \"_id\": \"69d67a08cb586484fb097632\"\n    }\n}"
+        }
+      ]
+    },
+    {
+      "name": "Announcement Creation",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "accept",
+            "value": "*/*"
+          },
+          {
+            "key": "accept-language",
+            "value": "en-US,en;q=0.9,bn;q=0.8"
+          },
+          {
+            "key": "authorization",
+            "value": "Bearer AES-eyJjaXBoZXJ0ZXh0IjoiekU1azg0Sm9pSjhnbnB4OGgvcit6SWtjVmszNXVtNlp6Q012bTlKTUN6REFvZHFhVTlYNmZKczVURFZBUG04UThVV1RvdFFHTTBNbWg0VGxOL3B1cnd1M1ZxVXQyekdSRzhBa3pQRk1jOTRRYlE1aUcyaDhPTFh0Tlp0L1B3WXlLbThpME1ndnNPQ21jamVMc1dacjhMa0RlTmVPUlM2UFdUcjFGVDdUMXZBdDBNMU0xc1ZrYlEyZHNpSEhGN0NXRytnNFVXYW5Uc2Erb1RBL0FmRDhFRUdxWXI5OVNEUU40VFI1bkVwNVUxckE1VmZyUXpYTFZkL093Nm4wTVZrRzZ2UDhtOFNCaEZaYWJQTHJ3elhadklPN2VhQTN1US9QTFpDZUYzamZ1SnVsN1JwV21YOTJQZGlRMlc2NXZtTVZhYmxrOWZmNnBXZks5dVEwaUhwYlg2OHlDWjBONFpLN3hpaytvclU2MjdpOGFKUHdWVk9tT1U0SHNBTGVWR0gyVmR6dXZ1OEVLL212dlMvVHllc0MxcldZVFRLN1hmWjM0eER1ZEtKTTJLb1N0Z0N0SHVQcVNWTFZyTVUyb21rYjZMWjVwajBQL1lIZkY5OVRxRDl1QVNqMytSZ0xiT0JTcE1mRHdVTVowZ1NINUlWSDAwYTRtSmx2Q2orMUI2TXAiLCJzYWx0IjoiODcyZjE4OTQ2Mjc3NTA5MDU5MWQwN2QxY2I3MTE4MWIiLCJpdiI6IjEwMjM3OGZjM2E0OGIyOGQ5N2RhZjBhNjVlNzZlMDliIiwiaXRlcmF0aW9ucyI6OTk5fQ=="
+          },
+          {
+            "key": "dnt",
+            "value": "1"
+          },
+          {
+            "key": "origin",
+            "value": "https://microsoft.yosuite.net"
+          },
+          {
+            "key": "priority",
+            "value": "u=1, i"
+          },
+          {
+            "key": "referer",
+            "value": "https://microsoft.yosuite.net/"
+          },
+          {
+            "key": "sec-ch-ua",
+            "value": "\"Chromium\";v=\"146\", \"Not-A.Brand\";v=\"24\", \"Google Chrome\";v=\"146\""
+          },
+          {
+            "key": "sec-ch-ua-mobile",
+            "value": "?0"
+          },
+          {
+            "key": "sec-ch-ua-platform",
+            "value": "\"Windows\""
+          },
+          {
+            "key": "sec-fetch-dest",
+            "value": "empty"
+          },
+          {
+            "key": "sec-fetch-mode",
+            "value": "cors"
+          },
+          {
+            "key": "sec-fetch-site",
+            "value": "same-site"
+          },
+          {
+            "key": "user-agent",
+            "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/146.0.0.0 Safari/537.36"
+          }
+        ],
+        "body": {
+          "mode": "formdata",
+          "formdata": [
+            {
+              "key": "data",
+              "value": "{\"title\":\"Hello Good People\",\"attachments\":null,\"applicable_scope\":\"all\",\"exclude_with\":null,\"is_event\":false,\"pinned\":false,\"enable_comments\":false,\"color\":null,\"category\":\"general\",\"content\":\"<p class=\\\"PlaygroundEditorTheme__paragraph\\\" dir=\\\"ltr\\\"><span style=\\\"white-space: pre-wrap;\\\">Today is the perfect day to play the cricket!</span></p>\"}",
+              "type": "text"
+            }
+          ]
+        },
+        "url": {
+          "raw": "https://api-backend.yosuite.net/component/modules/announcements/announcement/form/form-component/store-content",
+          "protocol": "https",
+          "host": [
+            "api-backend",
+            "yosuite",
+            "net"
+          ],
+          "path": [
+            "component",
+            "modules",
+            "announcements",
+            "announcement",
+            "form",
+            "form-component",
+            "store-content"
+          ]
+        },
+        "description": "Generated from cURL: curl 'https://api-backend.yosuite.net/component/modules/announcements/announcement/form/form-component/store-content' \\\r\n  -H 'accept: */*' \\\r\n  -H 'accept-language: en-US,en;q=0.9,bn;q=0.8' \\\r\n  -H 'authorization: Bearer AES-eyJjaXBoZXJ0ZXh0IjoiekU1azg0Sm9pSjhnbnB4OGgvcit6SWtjVmszNXVtNlp6Q012bTlKTUN6REFvZHFhVTlYNmZKczVURFZBUG04UThVV1RvdFFHTTBNbWg0VGxOL3B1cnd1M1ZxVXQyekdSRzhBa3pQRk1jOTRRYlE1aUcyaDhPTFh0Tlp0L1B3WXlLbThpME1ndnNPQ21jamVMc1dacjhMa0RlTmVPUlM2UFdUcjFGVDdUMXZBdDBNMU0xc1ZrYlEyZHNpSEhGN0NXRytnNFVXYW5Uc2Erb1RBL0FmRDhFRUdxWXI5OVNEUU40VFI1bkVwNVUxckE1VmZyUXpYTFZkL093Nm4wTVZrRzZ2UDhtOFNCaEZaYWJQTHJ3elhadklPN2VhQTN1US9QTFpDZUYzamZ1SnVsN1JwV21YOTJQZGlRMlc2NXZtTVZhYmxrOWZmNnBXZks5dVEwaUhwYlg2OHlDWjBONFpLN3hpaytvclU2MjdpOGFKUHdWVk9tT1U0SHNBTGVWR0gyVmR6dXZ1OEVLL212dlMvVHllc0MxcldZVFRLN1hmWjM0eER1ZEtKTTJLb1N0Z0N0SHVQcVNWTFZyTVUyb21rYjZMWjVwajBQL1lIZkY5OVRxRDl1QVNqMytSZ0xiT0JTcE1mRHdVTVowZ1NINUlWSDAwYTRtSmx2Q2orMUI2TXAiLCJzYWx0IjoiODcyZjE4OTQ2Mjc3NTA5MDU5MWQwN2QxY2I3MTE4MWIiLCJpdiI6IjEwMjM3OGZjM2E0OGIyOGQ5N2RhZjBhNjVlNzZlMDliIiwiaXRlcmF0aW9ucyI6OTk5fQ==' \\\r\n  -H 'content-type: multipart/form-data; boundary=----WebKitFormBoundaryfoxjgwUcJRkbe78g' \\\r\n  -H 'dnt: 1' \\\r\n  -H 'origin: https://microsoft.yosuite.net' \\\r\n  -H 'priority: u=1, i' \\\r\n  -H 'referer: https://microsoft.yosuite.net/' \\\r\n  -H 'sec-ch-ua: \"Chromium\";v=\"146\", \"Not-A.Brand\";v=\"24\", \"Google Chrome\";v=\"146\"' \\\r\n  -H 'sec-ch-ua-mobile: ?0' \\\r\n  -H 'sec-ch-ua-platform: \"Windows\"' \\\r\n  -H 'sec-fetch-dest: empty' \\\r\n  -H 'sec-fetch-mode: cors' \\\r\n  -H 'sec-fetch-site: same-site' \\\r\n  -H 'user-agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/146.0.0.0 Safari/537.36' \\\r\n  --data-raw $'------WebKitFormBoundaryfoxjgwUcJRkbe78g\\r\\nContent-Disposition: form-data; name=\"data\"\\r\\n\\r\\n{\"title\":\"Hello Good People\",\"attachments\":null,\"applicable_scope\":\"all\",\"exclude_with\":null,\"is_event\":false,\"pinned\":false,\"enable_comments\":false,\"color\":null,\"category\":\"general\",\"content\":\"<p class=\\\\\"PlaygroundEditorTheme__paragraph\\\\\" dir=\\\\\"ltr\\\\\"><span style=\\\\\"white-space: pre-wrap;\\\\\">Today is the perfect day to play the cricket\\u0021</span></p>\"}\\r\\n------WebKitFormBoundaryfoxjgwUcJRkbe78g--\\r\\n'"
+      },
+      "response": [
+        {
+          "name": "Announcement Creation",
+          "originalRequest": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "accept",
+                "value": "*/*"
+              },
+              {
+                "key": "accept-language",
+                "value": "en-US,en;q=0.9,bn;q=0.8"
+              },
+              {
+                "key": "authorization",
+                "value": "Bearer AES-eyJjaXBoZXJ0ZXh0IjoiekU1azg0Sm9pSjhnbnB4OGgvcit6SWtjVmszNXVtNlp6Q012bTlKTUN6REFvZHFhVTlYNmZKczVURFZBUG04UThVV1RvdFFHTTBNbWg0VGxOL3B1cnd1M1ZxVXQyekdSRzhBa3pQRk1jOTRRYlE1aUcyaDhPTFh0Tlp0L1B3WXlLbThpME1ndnNPQ21jamVMc1dacjhMa0RlTmVPUlM2UFdUcjFGVDdUMXZBdDBNMU0xc1ZrYlEyZHNpSEhGN0NXRytnNFVXYW5Uc2Erb1RBL0FmRDhFRUdxWXI5OVNEUU40VFI1bkVwNVUxckE1VmZyUXpYTFZkL093Nm4wTVZrRzZ2UDhtOFNCaEZaYWJQTHJ3elhadklPN2VhQTN1US9QTFpDZUYzamZ1SnVsN1JwV21YOTJQZGlRMlc2NXZtTVZhYmxrOWZmNnBXZks5dVEwaUhwYlg2OHlDWjBONFpLN3hpaytvclU2MjdpOGFKUHdWVk9tT1U0SHNBTGVWR0gyVmR6dXZ1OEVLL212dlMvVHllc0MxcldZVFRLN1hmWjM0eER1ZEtKTTJLb1N0Z0N0SHVQcVNWTFZyTVUyb21rYjZMWjVwajBQL1lIZkY5OVRxRDl1QVNqMytSZ0xiT0JTcE1mRHdVTVowZ1NINUlWSDAwYTRtSmx2Q2orMUI2TXAiLCJzYWx0IjoiODcyZjE4OTQ2Mjc3NTA5MDU5MWQwN2QxY2I3MTE4MWIiLCJpdiI6IjEwMjM3OGZjM2E0OGIyOGQ5N2RhZjBhNjVlNzZlMDliIiwiaXRlcmF0aW9ucyI6OTk5fQ=="
+              },
+              {
+                "key": "dnt",
+                "value": "1"
+              },
+              {
+                "key": "origin",
+                "value": "https://microsoft.yosuite.net"
+              },
+              {
+                "key": "priority",
+                "value": "u=1, i"
+              },
+              {
+                "key": "referer",
+                "value": "https://microsoft.yosuite.net/"
+              },
+              {
+                "key": "sec-ch-ua",
+                "value": "\"Chromium\";v=\"146\", \"Not-A.Brand\";v=\"24\", \"Google Chrome\";v=\"146\""
+              },
+              {
+                "key": "sec-ch-ua-mobile",
+                "value": "?0"
+              },
+              {
+                "key": "sec-ch-ua-platform",
+                "value": "\"Windows\""
+              },
+              {
+                "key": "sec-fetch-dest",
+                "value": "empty"
+              },
+              {
+                "key": "sec-fetch-mode",
+                "value": "cors"
+              },
+              {
+                "key": "sec-fetch-site",
+                "value": "same-site"
+              },
+              {
+                "key": "user-agent",
+                "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/146.0.0.0 Safari/537.36"
+              }
+            ],
+            "body": {
+              "mode": "formdata",
+              "formdata": [
+                {
+                  "key": "data",
+                  "value": "{\"title\":\"Hello Good People\",\"attachments\":null,\"applicable_scope\":\"all\",\"exclude_with\":null,\"is_event\":false,\"pinned\":false,\"enable_comments\":false,\"color\":null,\"category\":\"general\",\"content\":\"<p class=\\\"PlaygroundEditorTheme__paragraph\\\" dir=\\\"ltr\\\"><span style=\\\"white-space: pre-wrap;\\\">Today is the perfect day to play the cricket!</span></p>\"}",
+                  "type": "text"
+                }
+              ]
+            },
+            "url": {
+              "raw": "https://api-backend.yosuite.net/component/modules/announcements/announcement/form/form-component/store-content",
+              "protocol": "https",
+              "host": [
+                "api-backend",
+                "yosuite",
+                "net"
+              ],
+              "path": [
+                "component",
+                "modules",
+                "announcements",
+                "announcement",
+                "form",
+                "form-component",
+                "store-content"
+              ]
+            }
+          },
+          "status": "OK",
+          "code": 200,
+          "_postman_previewlanguage": null,
+          "header": [
+            {
+              "key": "Date",
+              "value": "Wed, 08 Apr 2026 15:58:29 GMT"
+            },
+            {
+              "key": "Content-Type",
+              "value": "application/json"
+            },
+            {
+              "key": "Content-Length",
+              "value": "476"
+            },
+            {
+              "key": "Connection",
+              "value": "keep-alive"
+            },
+            {
+              "key": "access-control-allow-credentials",
+              "value": "true"
+            },
+            {
+              "key": "access-control-allow-origin",
+              "value": "https://microsoft.yosuite.net"
+            },
+            {
+              "key": "access-control-expose-headers",
+              "value": "*"
+            },
+            {
+              "key": "alt-svc",
+              "value": "h3=\":443\"; ma=86400"
+            },
+            {
+              "key": "Cache-Control",
+              "value": "no-cache, private"
+            },
+            {
+              "key": "Content-Encoding",
+              "value": "gzip"
+            },
+            {
+              "key": "vary",
+              "value": "Origin"
+            },
+            {
+              "key": "vary",
+              "value": "accept-encoding"
+            },
+            {
+              "key": "via",
+              "value": "1.1 Caddy"
+            },
+            {
+              "key": "via",
+              "value": "1.1 Caddy"
+            },
+            {
+              "key": "cf-cache-status",
+              "value": "DYNAMIC"
+            },
+            {
+              "key": "Nel",
+              "value": "{\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}"
+            },
+            {
+              "key": "Report-To",
+              "value": "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=kS%2FWlWv0zOTwykhR65Qz%2BmBILgh3zJSleOB7EJhc3zVh9DRWDOiwQbS%2BSzC7hlzSBNFn3zzv5dTtebc907enCVLNC9gsuCSMRZOtH6qlo3ykT1rJ37iXA767%2FRsyFflW9iQcbPJqe9kuqQ%3D%3D\"}]}"
+            },
+            {
+              "key": "Server",
+              "value": "cloudflare"
+            },
+            {
+              "key": "CF-RAY",
+              "value": "9e92792dea6a9cba-DAC"
+            }
+          ],
+          "cookie": [],
+          "body": "{\n    \"message\": {\n        \"success\": [\n            \"Data Inserted Successfully\"\n        ]\n    },\n    \"tracer\": null,\n    \"data\": {\n        \"title\": \"Hello Good People\",\n        \"applicable_scope\": \"all\",\n        \"exclude_with\": null,\n        \"is_event\": false,\n        \"pinned\": false,\n        \"enable_comments\": false,\n        \"color\": \"#a6f3e0\",\n        \"category\": \"general\",\n        \"content\": \"<p class=\\\"PlaygroundEditorTheme__paragraph\\\" dir=\\\"ltr\\\"><span style=\\\"white-space: pre-wrap;\\\">Today is the perfect day to play the cricket!</span></p>\",\n        \"share_with\": [\n            {\n                \"temp\": \"Share with\",\n                \"employees\": [],\n                \"departments\": [],\n                \"locations\": [],\n                \"roles\": []\n            }\n        ],\n        \"workspace_id\": \"692fdff612638d98639c5d62\",\n        \"created_by\": \"692fdfff547f27aebd0f0c4c\",\n        \"updated_at\": \"2026-04-08T15:58:26.842000Z\",\n        \"created_at\": \"2026-04-08T15:58:26.842000Z\",\n        \"_id\": \"69d67b2257764e3478031144\",\n        \"attachments\": []\n    }\n}"
+        }
+      ]
+    }
+  ]
+}
